@@ -1,0 +1,9 @@
+name,quantity,value,unit,reference,role
+Cl-e6 water,oxygen lifetime,3.7,us,8,independent comparison
+T4SP water,oxygen lifetime,4.4,us,8,independent comparison
+AlPcS4 water,oxygen lifetime,4.3,us,8,independent comparison
+Cl-e6 water 5% FBS,oxygen lifetime,0.4,us,8,environment challenge
+LOX isobutanal,photons per O2 consumed,1.3e-9,dimensionless,9,independent aggregate yield
+LOX PUFA,photons per O2 consumed,1e-10,dimensionless,10,independent aggregate yield
+LOX PUFA with DBAS,photons per O2 consumed,1e-8,dimensionless,10,sensitized aggregate yield
+LOX PUFA with chlorophyll,photons per O2 consumed,1e-7,dimensionless,10,sensitized aggregate yield

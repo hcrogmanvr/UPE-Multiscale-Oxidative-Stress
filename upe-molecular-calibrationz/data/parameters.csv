@@ -1,0 +1,23 @@
+id,value,reported_plusminus,unit,status,context,reference
+kp_LA,62,,M^-1 s^-1,reference,benzene 37 C linoleic acid reference clock,1
+kp_AA,197,13,M^-1 s^-1,measured,benzene 37 C,1
+kp_EPA,249,16,M^-1 s^-1,measured,benzene 37 C,1
+kp_DHA,334,37,M^-1 s^-1,measured,benzene 37 C,1
+phi_HOCl,0.13,0.02,dimensionless,measured,LAOOH plus HOCl physiological pH plateau; distinct direct route,2
+tau_C,13,2,us,measured,triplet acetone in water; oxygenation not established from abstract,3
+lambda_C,430,,nm,measured,triplet acetone chemiluminescence assignment,4
+lambda_D,1270,,nm,measured,singlet oxygen monomolecular emission,4
+J_HRP,0.19,,uM/min,literature estimate,10 mM IBAL 5 uM HRP; D2O experiment,4
+eta_ET,0.25,,dimensionless,class-level scenario,midpoint of 0.2 to 0.3 aliphatic ketone efficiency; not acetone-specific,5
+tau_D_H2O,3.5,0.1,us,compiled measurement,air-saturated water room temperature Table S1,6
+tau_D_D2O,68.9,1.4,us,compiled measurement,air-saturated D2O room temperature Table S1,6
+kr_D_H2O,0.25,,s^-1,literature estimate,water; review Table 2 and text,7
+kr_D_D2O,0.22,,s^-1,literature estimate,D2O; review Table 2,7
+kr_C,100,,s^-1,assumed,illustrative carbonyl radiative rate not measured in matched solution,none
+kq_C,3e9,,M^-1 s^-1,assumed,illustrative oxygen quenching coefficient not measured here,none
+phi_C,0.01,,dimensionless,assumed,lipid precursor decomposition to triplet carbonyl not calibrated,none
+O2,200,,uM,assumed,constant oxygen scenario,none
+volume,20,,uL,assumed,reference sample not A549 dish,none
+eff_vis,0.01,,dimensionless,assumed,overall visible detection efficiency,none
+eff_nir,0.01,,dimensionless,assumed,independent hypothetical 1270 nm detector not A549 PMT,none
+kd,0.003,,s^-1,assumed,lipid hydroperoxide loss/decomposition,none

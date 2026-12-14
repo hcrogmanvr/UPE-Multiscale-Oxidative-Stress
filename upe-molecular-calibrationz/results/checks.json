@@ -1,0 +1,7 @@
+{
+  "lipid_balance_max_M": 6.776263578034403e-20,
+  "impulse_integral_max_relative_error": 3.818537517741305e-06,
+  "A549_distinct": 45,
+  "lhs_samples": 8192,
+  "intensity_log_sensitivity_rank": 1
+}
