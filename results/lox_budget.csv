@@ -1,0 +1,5 @@
+name,quantity,value,unit,reference,role,illustrative_unsensitized_visible_Y_per_triplet,implied_triplets_per_O2_if_all_visible,interpretation
+LOX isobutanal,photons per O2 consumed,1.3e-09,dimensionless,9,independent aggregate yield,0.00014772727272727274,8.8e-06,cross-system inversion; sensitized rows not mechanistically modeled
+LOX PUFA,photons per O2 consumed,1e-10,dimensionless,10,independent aggregate yield,0.00014772727272727274,6.769230769230769e-07,cross-system inversion; sensitized rows not mechanistically modeled
+LOX PUFA with DBAS,photons per O2 consumed,1e-08,dimensionless,10,sensitized aggregate yield,0.00014772727272727274,6.76923076923077e-05,cross-system inversion; sensitized rows not mechanistically modeled
+LOX PUFA with chlorophyll,photons per O2 consumed,1e-07,dimensionless,10,sensitized aggregate yield,0.00014772727272727274,0.0006769230769230768,cross-system inversion; sensitized rows not mechanistically modeled

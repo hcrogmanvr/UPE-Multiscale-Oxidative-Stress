@@ -1,0 +1,5 @@
+name,quantity,value,unit,reference,role,reference_prediction_us,relative_error_pct,additional_decay_s
+Cl-e6 water,oxygen lifetime,3.7,us,8,independent comparison,3.5,-5.40540540540541,-15444.015444015502
+T4SP water,oxygen lifetime,4.4,us,8,independent comparison,3.5,-20.45454545454546,-58441.558441558474
+AlPcS4 water,oxygen lifetime,4.3,us,8,independent comparison,3.5,-18.604651162790695,-53156.146179401985
+Cl-e6 water 5% FBS,oxygen lifetime,0.4,us,8,environment challenge,3.5,775.0,2214285.714285714
