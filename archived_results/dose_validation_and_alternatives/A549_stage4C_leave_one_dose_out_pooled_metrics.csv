@@ -1,0 +1,7 @@
+Metric,Value,Units
+Pooled held-out N,45.0,count
+Pooled CV RSS,272.3515155390481,cps^2
+Pooled CV RMSE,2.4601333095724174,cps
+Pooled CV MAE,2.0263856982634407,cps
+Pooled CV R2,0.8163261966960831,dimensionless
+Pooled CV bias,0.033843175563554304,cps

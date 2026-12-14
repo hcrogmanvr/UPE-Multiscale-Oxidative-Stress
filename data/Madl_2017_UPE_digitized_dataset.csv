@@ -1,0 +1,181 @@
+Cell line,TNF-alpha (ng/mL),Time (h),Time label,Median UPE (cps),Estimated digitization uncertainty (+/- cps),Phase,Source,Note
+A431,0,0,0 min,27,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A431,5,0,0 min,26,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A431,10,0,0 min,23,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A431,20,0,0 min,19,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A431,40,0,0 min,20,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A431,0,0.5,30 min,27,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A431,5,0.5,30 min,26,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A431,10,0.5,30 min,23,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A431,20,0.5,30 min,24,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A431,40,0.5,30 min,20,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A431,0,1,60 min,25,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A431,5,1,60 min,22,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A431,10,1,60 min,21,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A431,20,1,60 min,18,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A431,40,1,60 min,16,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A431,0,1.5,90 min,21,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A431,5,1.5,90 min,15,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A431,10,1.5,90 min,14,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A431,20,1.5,90 min,8,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A431,40,1.5,90 min,7,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A431,0,2,2 h,9,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A431,5,2,2 h,6,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A431,10,2,2 h,6,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A431,20,2,2 h,6,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A431,40,2,2 h,6,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A431,0,5,5 h,18,0.5,Phase 2: first rebound,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A431,5,5,5 h,16,0.5,Phase 2: first rebound,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A431,10,5,5 h,16,0.5,Phase 2: first rebound,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A431,20,5,5 h,13,0.5,Phase 2: first rebound,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A431,40,5,5 h,11,0.5,Phase 2: first rebound,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A431,0,12,12 h,15,0.5,Phase 3: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A431,5,12,12 h,12,0.5,Phase 3: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A431,10,12,12 h,11,0.5,Phase 3: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A431,20,12,12 h,9,0.5,Phase 3: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A431,40,12,12 h,7,0.5,Phase 3: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A431,0,24,24 h,26,0.5,Phase 4: second rebound,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A431,5,24,24 h,23,0.5,Phase 4: second rebound,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A431,10,24,24 h,22,0.5,Phase 4: second rebound,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A431,20,24,24 h,22,0.5,Phase 4: second rebound,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A431,40,24,24 h,19,0.5,Phase 4: second rebound,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A431,0,48,48 h,10,0.5,Phase 5: final decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A431,5,48,48 h,12,0.5,Phase 5: final decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A431,10,48,48 h,10,0.5,Phase 5: final decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A431,20,48,48 h,9,0.5,Phase 5: final decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A431,40,48,48 h,10,0.5,Phase 5: final decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A549,0,0,0 min,28,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A549,5,0,0 min,23,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A549,10,0,0 min,20,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A549,20,0,0 min,14,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A549,40,0,0 min,12,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A549,0,0.5,30 min,24,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A549,5,0.5,30 min,23,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A549,10,0.5,30 min,22,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A549,20,0.5,30 min,21,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A549,40,0.5,30 min,20,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A549,0,1,60 min,22,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A549,5,1,60 min,19,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A549,10,1,60 min,19,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A549,20,1,60 min,17,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A549,40,1,60 min,13,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A549,0,1.5,90 min,12,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A549,5,1.5,90 min,11,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A549,10,1.5,90 min,9,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A549,20,1.5,90 min,8,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A549,40,1.5,90 min,7,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A549,0,2,2 h,7,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A549,5,2,2 h,7,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A549,10,2,2 h,6,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A549,20,2,2 h,5,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A549,40,2,2 h,5,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A549,0,5,5 h,15,0.5,Phase 2: first rebound,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A549,5,5,5 h,15,0.5,Phase 2: first rebound,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A549,10,5,5 h,14,0.5,Phase 2: first rebound,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A549,20,5,5 h,14,0.5,Phase 2: first rebound,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A549,40,5,5 h,10,0.5,Phase 2: first rebound,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A549,0,12,12 h,15,0.5,Phase 3: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A549,5,12,12 h,12,0.5,Phase 3: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A549,10,12,12 h,14,0.5,Phase 3: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A549,20,12,12 h,12,0.5,Phase 3: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A549,40,12,12 h,11,0.5,Phase 3: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A549,0,24,24 h,16,0.5,Phase 4: second rebound,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A549,5,24,24 h,21,0.5,Phase 4: second rebound,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A549,10,24,24 h,16,0.5,Phase 4: second rebound,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A549,20,24,24 h,17,0.5,Phase 4: second rebound,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A549,40,24,24 h,15,0.5,Phase 4: second rebound,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A549,0,48,48 h,10,0.5,Phase 5: final decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A549,5,48,48 h,9,0.5,Phase 5: final decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A549,10,48,48 h,10,0.5,Phase 5: final decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A549,20,48,48 h,7,0.5,Phase 5: final decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+A549,40,48,48 h,7,0.5,Phase 5: final decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HaCaT,0,0,0 min,26,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HaCaT,5,0,0 min,23,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HaCaT,10,0,0 min,19,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HaCaT,20,0,0 min,18,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HaCaT,40,0,0 min,14,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HaCaT,0,0.5,30 min,19,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HaCaT,5,0.5,30 min,17,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HaCaT,10,0.5,30 min,19,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HaCaT,20,0.5,30 min,17,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HaCaT,40,0.5,30 min,16,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HaCaT,0,1,60 min,17,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HaCaT,5,1,60 min,14,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HaCaT,10,1,60 min,15,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HaCaT,20,1,60 min,15,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HaCaT,40,1,60 min,15,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HaCaT,0,1.5,90 min,11,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HaCaT,5,1.5,90 min,11,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HaCaT,10,1.5,90 min,11,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HaCaT,20,1.5,90 min,11,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HaCaT,40,1.5,90 min,11,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HaCaT,0,2,2 h,12,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HaCaT,5,2,2 h,11,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HaCaT,10,2,2 h,11,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HaCaT,20,2,2 h,9,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HaCaT,40,2,2 h,11,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HaCaT,0,5,5 h,13,0.5,Phase 2: first rebound,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HaCaT,5,5,5 h,14,0.5,Phase 2: first rebound,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HaCaT,10,5,5 h,13,0.5,Phase 2: first rebound,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HaCaT,20,5,5 h,11,0.5,Phase 2: first rebound,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HaCaT,40,5,5 h,10,0.5,Phase 2: first rebound,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HaCaT,0,12,12 h,9,0.5,Phase 3: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HaCaT,5,12,12 h,9,0.5,Phase 3: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HaCaT,10,12,12 h,9,0.5,Phase 3: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HaCaT,20,12,12 h,9,0.5,Phase 3: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HaCaT,40,12,12 h,8,0.5,Phase 3: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HaCaT,0,24,24 h,12,0.5,Phase 4: second rebound,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HaCaT,5,24,24 h,12,0.5,Phase 4: second rebound,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HaCaT,10,24,24 h,13,0.5,Phase 4: second rebound,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HaCaT,20,24,24 h,11,0.5,Phase 4: second rebound,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HaCaT,40,24,24 h,9,0.5,Phase 4: second rebound,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HaCaT,0,48,48 h,8,0.5,Phase 5: final decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HaCaT,5,48,48 h,7,0.5,Phase 5: final decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HaCaT,10,48,48 h,7,0.5,Phase 5: final decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HaCaT,20,48,48 h,8,0.5,Phase 5: final decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HaCaT,40,48,48 h,8,0.5,Phase 5: final decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HeLa,0,0,0 min,25,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HeLa,5,0,0 min,21,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HeLa,10,0,0 min,19,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HeLa,20,0,0 min,16,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HeLa,40,0,0 min,15,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HeLa,0,0.5,30 min,17,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HeLa,5,0.5,30 min,15,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HeLa,10,0.5,30 min,13,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HeLa,20,0.5,30 min,13,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HeLa,40,0.5,30 min,12,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HeLa,0,1,60 min,15,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HeLa,5,1,60 min,13,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HeLa,10,1,60 min,14,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HeLa,20,1,60 min,14,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HeLa,40,1,60 min,14,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HeLa,0,1.5,90 min,12,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HeLa,5,1.5,90 min,12,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HeLa,10,1.5,90 min,12,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HeLa,20,1.5,90 min,11,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HeLa,40,1.5,90 min,10,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HeLa,0,2,2 h,10,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HeLa,5,2,2 h,10,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HeLa,10,2,2 h,9,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HeLa,20,2,2 h,10,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HeLa,40,2,2 h,9,0.5,Phase 1: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HeLa,0,5,5 h,15,0.5,Phase 2: first rebound,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HeLa,5,5,5 h,16,0.5,Phase 2: first rebound,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HeLa,10,5,5 h,14,0.5,Phase 2: first rebound,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HeLa,20,5,5 h,12,0.5,Phase 2: first rebound,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HeLa,40,5,5 h,12,0.5,Phase 2: first rebound,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HeLa,0,12,12 h,10,0.5,Phase 3: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HeLa,5,12,12 h,10,0.5,Phase 3: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HeLa,10,12,12 h,13,0.5,Phase 3: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HeLa,20,12,12 h,12,0.5,Phase 3: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HeLa,40,12,12 h,11,0.5,Phase 3: decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HeLa,0,24,24 h,13,0.5,Phase 4: second rebound,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HeLa,5,24,24 h,13,0.5,Phase 4: second rebound,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HeLa,10,24,24 h,12,0.5,Phase 4: second rebound,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HeLa,20,24,24 h,12,0.5,Phase 4: second rebound,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HeLa,40,24,24 h,11,0.5,Phase 4: second rebound,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HeLa,0,48,48 h,8,0.5,Phase 5: final decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HeLa,5,48,48 h,8,0.5,Phase 5: final decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HeLa,10,48,48 h,7,0.5,Phase 5: final decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HeLa,20,48,48 h,7,0.5,Phase 5: final decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
+HeLa,40,48,48 h,8,0.5,Phase 5: final decline,"Madl et al. (2017), Scientific Reports 7:11249, Fig. 1, DOI:10.1038/s41598-017-10949-z",Approximate manual digitization from plotted median marker
